@@ -1,0 +1,42 @@
+[
+  {
+    "intent": "horario",
+    "questions": [
+      "Qual é o horário da escola?",
+      "Quando começam as aulas?",
+      "Que horas inicia a escola?",
+      "Qual é o horário das aulas?"
+    ],
+    "answer": "As aulas começam às 7h00 e terminam às 17h00."
+  },
+
+  {
+    "intent": "localizacao",
+    "questions": [
+      "Onde fica a escola?",
+      "Qual é a localização da escola?",
+      "Onde vocês estão localizados?"
+    ],
+    "answer": "A escola está localizada em Luanda, Angola."
+  },
+
+  {
+    "intent": "cursos",
+    "questions": [
+      "Quais cursos existem?",
+      "Que cursos a escola oferece?",
+      "Quais são os cursos?"
+    ],
+    "answer": "A escola oferece cursos de Informática, Gestão, Contabilidade e Design."
+  },
+
+  {
+    "intent": "contato",
+    "questions": [
+      "Qual é o contacto?",
+      "Número da escola",
+      "Como entrar em contacto?"
+    ],
+    "answer": "Pode contactar a escola pelo número 929 821 547."
+  }
+]
